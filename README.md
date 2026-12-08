@@ -1,17 +1,16 @@
 
 # Smart File Organizer
 
-A Python-based desktop application that automatically organizes files into different folders based on file types.
+A Python-based desktop application designed to automatically organize files, detect duplicates, and simplify file management.
 
 ## Features
 
-- Automatic file organization
-- Categorizes files by extensions
+- Automatic file organization by file type
 - Duplicate file detection
 - Duplicate file report generation
 - Undo file organization
-- GUI-based interface using Tkinter
-- Easy to use
+- User-friendly graphical interface
+- Easy file management
 
 ## Technologies Used
 
@@ -19,25 +18,29 @@ A Python-based desktop application that automatically organizes files into diffe
 - Tkinter
 - OS Module
 - Shutil
-- Pandas (if applicable)
+- CSV
 
 ## Project Structure
 
+```text
 Smart-File-Organizer/
-- Programs/
-  - main.py
-  - gui.py
-  - organizer.py
-  - config.py
-- README.md
-- .gitignore
+│
+├── Programs/
+│   ├── main.py
+│   ├── gui.py
+│   ├── organizer.py
+│   └── config.py
+│
+├── README.md
+└── .gitignore
+```
 
 ## How to Run
 
-1. Download or clone this repository.
+1. Clone this repository.
 2. Open the project folder in VS Code.
-3. Activate the virtual environment.
-4. Run the application:
+3. Install Python.
+4. Run:
 
 ```bash
 python Programs/main.py
@@ -45,7 +48,7 @@ python Programs/main.py
 
 ## Author
 
-Abhimanyu kumar
+Abhimanyu Singh
 
 ## GitHub Repository
 
