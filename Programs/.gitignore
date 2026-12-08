@@ -1,0 +1,12 @@
+@"
+venv/
+.venv/
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+Programs_Backup/
+FileOrganizerTest/
+duplicate_report.csv
+"@ | Set-Content .gitignore
