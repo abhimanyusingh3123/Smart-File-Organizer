@@ -53,3 +53,6 @@ Abhimanyu Singh
 ## GitHub Repository
 
 https://github.com/abhimanyusingh3123/Smart-File-Organizer
+## Application Screenshot
+
+![Smart File Organizer](screenshots/main-gui.png)
